@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor-notas">
+        <h1>Tareas</h1>
+        
+        <div class="entrada">
+            <input type="text" id="nuevaTarea" placeholder="¿Qué hay que hacer?">
+            <button class="btn-anadir" onclick="agregar()">Añadir Tarea</button>
+        </div>
+
+        <div class="grupos">
+            <h3>📌 Pendientes</h3>
+            <ul id="listaPendientes"></ul>
+
+            <h3>⭐ No tan importantes</h3>
+            <ul id="listaNoImportantes"></ul>
+
+            <h3>✅ Completadas</h3>
+            <ul id="listaCompletadas"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
